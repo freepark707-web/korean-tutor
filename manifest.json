@@ -1,0 +1,18 @@
+{
+  "name": "Luyện Nói Tiếng Hàn · 한국어 따라말하기",
+  "short_name": "Tiếng Hàn",
+  "description": "Luyện phát âm tiếng Hàn miễn phí mỗi ngày · 매일 5분 한국어 따라말하기",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f5f0",
+  "theme_color": "#2d6a4f",
+  "icons": [
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
