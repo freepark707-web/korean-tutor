@@ -1,0 +1,25 @@
+{
+  "_guide": "문장을 추가하거나 난이도(level: 1 기초 / 2 일상회화)를 바꾸려면 이 JSON 파일만 수정하면 됩니다.",
+  "lessons": [
+    { "id": "l01", "level": 1, "categoryKo": "인사", "categoryVi": "Chào hỏi", "ko": "안녕하세요", "vi": "Xin chào", "roman": "an-nyeong-ha-se-yo" },
+    { "id": "l02", "level": 1, "categoryKo": "인사", "categoryVi": "Chào hỏi", "ko": "감사합니다", "vi": "Cảm ơn nhiều", "roman": "gam-sa-ham-ni-da" },
+    { "id": "l03", "level": 1, "categoryKo": "인사", "categoryVi": "Chào hỏi", "ko": "죄송합니다", "vi": "Xin lỗi", "roman": "joe-song-ham-ni-da" },
+    { "id": "l04", "level": 1, "categoryKo": "인사", "categoryVi": "Chào hỏi", "ko": "괜찮아요", "vi": "Không sao đâu", "roman": "gwaen-cha-na-yo" },
+    { "id": "l05", "level": 1, "categoryKo": "인사", "categoryVi": "Chào hỏi", "ko": "잘 지냈어요?", "vi": "Bạn có khỏe không?", "roman": "jal ji-nae-sseo-yo?" },
+    { "id": "l06", "level": 1, "categoryKo": "인사", "categoryVi": "Chào hỏi", "ko": "만나서 반가워요", "vi": "Rất vui được gặp bạn", "roman": "man-na-seo ban-ga-wo-yo" },
+    { "id": "l07", "level": 1, "categoryKo": "가족·일상", "categoryVi": "Gia đình", "ko": "잘 잤어요?", "vi": "Ngủ có ngon không?", "roman": "jal ja-sseo-yo?" },
+    { "id": "l08", "level": 1, "categoryKo": "가족·일상", "categoryVi": "Gia đình", "ko": "다녀올게요", "vi": "Em đi đây nhé", "roman": "da-nyeo-ol-ge-yo" },
+    { "id": "l09", "level": 1, "categoryKo": "가족·일상", "categoryVi": "Gia đình", "ko": "밥 먹었어요?", "vi": "Ăn cơm chưa?", "roman": "bap meo-geo-sseo-yo?" },
+    { "id": "l10", "level": 1, "categoryKo": "가족·일상", "categoryVi": "Gia đình", "ko": "맛있게 드세요", "vi": "Chúc ngon miệng", "roman": "ma-sit-ge deu-se-yo" },
+    { "id": "l11", "level": 1, "categoryKo": "가족·일상", "categoryVi": "Gia đình", "ko": "너무 맛있어요", "vi": "Ngon quá đi mất", "roman": "neo-mu ma-si-sseo-yo" },
+    { "id": "l12", "level": 1, "categoryKo": "가족·일상", "categoryVi": "Gia đình", "ko": "오늘 하루 수고했어요", "vi": "Hôm nay vất vả rồi", "roman": "o-neul ha-ru su-go-hae-sseo-yo" },
+    { "id": "l13", "level": 2, "categoryKo": "외출·카페", "categoryVi": "Ra ngoài", "ko": "이거 얼마예요?", "vi": "Cái này bao nhiêu tiền?", "roman": "i-geo eol-ma-ye-yo?" },
+    { "id": "l14", "level": 2, "categoryKo": "외출·카페", "categoryVi": "Ra ngoài", "ko": "물 한 잔 주세요", "vi": "Cho tôi một ly nước", "roman": "mul han jan ju-se-yo" },
+    { "id": "l15", "level": 2, "categoryKo": "외출·카페", "categoryVi": "Ra ngoài", "ko": "잠시만 기다려 주세요", "vi": "Xin vui lòng đợi một chút", "roman": "jam-si-man gi-da-ryeo ju-se-yo" },
+    { "id": "l16", "level": 2, "categoryKo": "외출·카페", "categoryVi": "Ra ngoài", "ko": "천천히 말해 주세요", "vi": "Xin hãy nói chậm thôi", "roman": "cheon-cheo-ni mal-hae ju-se-yo" },
+    { "id": "l17", "level": 2, "categoryKo": "생활 회화", "categoryVi": "Giao tiếp", "ko": "다시 한번 말해 주세요", "vi": "Xin hãy nói lại một lần nữa", "roman": "da-si han-beon mal-hae ju-se-yo" },
+    { "id": "l18", "level": 2, "categoryKo": "생활 회화", "categoryVi": "Giao tiếp", "ko": "오늘 날씨가 정말 좋아요", "vi": "Hôm nay thời tiết thật đẹp", "roman": "o-neul nal-ssi-ga jeong-mal jo-a-yo" },
+    { "id": "l19", "level": 2, "categoryKo": "생활 회화", "categoryVi": "Giao tiếp", "ko": "화장실이 어디예요?", "vi": "Nhà vệ sinh ở đâu vậy?", "roman": "hwa-jang-si-ri eo-di-ye-yo?" },
+    { "id": "l20", "level": 2, "categoryKo": "생활 회화", "categoryVi": "Giao tiếp", "ko": "도와주셔서 감사합니다", "vi": "Cảm ơn vì đã giúp đỡ", "roman": "do-wa-ju-syeo-seo gam-sa-ham-ni-da" }
+  ]
+}

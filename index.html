@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>한국어 따라말하기 · Luyện Nói Tiếng Hàn</title>
+  <meta name="description" content="성인 학습자를 위한 무료 한국어 따라말하기 튜터 · Luyện phát âm tiếng Hàn miễn phí" />
+  <link rel="stylesheet" href="./styles.css?v=1.0.0" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- 상단 헤더 & 오늘 진행도 바 -->
+    <header class="top-header">
+      <div class="brand-row">
+        <div>
+          <h1 class="brand-title">Luyện Nói Tiếng Hàn</h1>
+          <p class="brand-sub">한국어 따라말하기</p>
+        </div>
+        <div class="level-tabs" role="tablist" aria-label="Level filter">
+          <button type="button" class="level-tab active" data-level-filter="all">Tất cả</button>
+          <button type="button" class="level-tab" data-level-filter="1">Lv.1</button>
+          <button type="button" class="level-tab" data-level-filter="2">Lv.2</button>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="progress-text">Hôm nay 0 / 20 · 오늘 0/20</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 메인 학습 카드 -->
+    <main class="main-area">
+      <section class="lesson-card" aria-live="polite">
+        <div class="card-tags">
+          <span id="category-pill" class="tag-pill">Chào hỏi · 인사</span>
+          <span id="level-pill" class="level-pill">Lv.1</span>
+        </div>
+
+        <div class="sentence-block">
+          <div id="sentence-ko" class="sentence-ko">안녕하세요</div>
+          <div id="sentence-roman" class="sentence-roman">an-nyeong-ha-se-yo</div>
+          <div id="sentence-vi" class="sentence-vi">Xin chào</div>
+        </div>
+
+        <!-- TTS 듣기 컨트롤 -->
+        <div class="listen-row">
+          <button id="btn-listen" type="button" class="btn-outline">
+            <span class="ico" aria-hidden="true">🔊</span>
+            <span>Nghe lại <small>다시 듣기</small></span>
+          </button>
+          <button id="btn-slow" type="button" class="btn-outline subtle">
+            <span class="ico" aria-hidden="true">🐢</span>
+            <span>Chậm <small>느리게</small></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 실시간 인식 중 텍스트 -->
+      <div id="interim-box" class="interim-box hidden" aria-live="polite"></div>
+
+      <!-- 상태 안내 (권한 거부 / 오프라인 / 한국어 보이스 안내) -->
+      <div id="notice-box" class="notice-box hidden" role="status"></div>
+
+      <!-- 채점 & 피드백 카드 (담백한 어학앱 톤) -->
+      <section id="feedback-card" class="feedback-card hidden" aria-live="polite">
+        <div class="fb-top">
+          <div id="fb-score" class="fb-score">92%</div>
+          <div id="fb-badge" class="fb-badge">Rất tốt! · 아주 좋음</div>
+        </div>
+
+        <div class="fb-compare">
+          <div class="fb-label">Câu mẫu · 목표 문장</div>
+          <div id="fb-diff" class="fb-diff"></div>
+
+          <div class="fb-label">Giọng của bạn · 인식된 내 발음</div>
+          <div id="fb-heard" class="fb-heard"></div>
+        </div>
+
+        <div class="fb-comment">
+          <p id="fb-comment-vi" class="fb-comment-vi"></p>
+          <p id="fb-comment-ko" class="fb-comment-ko"></p>
+        </div>
+
+        <div class="fb-actions">
+          <button id="btn-retry" type="button" class="btn-secondary">Nói lại · 다시 말하기</button>
+          <button id="btn-next-fb" type="button" class="btn-primary">Câu tiếp theo →</button>
+        </div>
+      </section>
+
+      <!-- 메인 마이크 버튼 -->
+      <div class="mic-zone">
+        <button id="btn-mic" type="button" class="mic-btn" aria-pressed="false">
+          <span class="mic-circle" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+              <line x1="12" y1="19" x2="12" y2="22"/>
+            </svg>
+          </span>
+          <span class="mic-text">
+            <strong id="mic-label">Nhấn để nói · 따라 말하기</strong>
+            <small id="mic-sub">Nói theo câu tiếng Hàn ở trên</small>
+          </span>
+        </button>
+      </div>
+    </main>
+
+    <!-- 하단 문장 이동 & 프라이버시 안내 -->
+    <footer class="bottom-footer">
+      <nav class="nav-row" aria-label="Lesson navigation">
+        <button id="btn-prev" type="button" class="nav-btn">← Trước</button>
+        <button id="btn-list" type="button" class="nav-btn list-btn">
+          <span>Danh sách</span>
+          <span id="page-counter" class="page-counter">1 / 20</span>
+        </button>
+        <button id="btn-next" type="button" class="nav-btn">Tiếp →</button>
+      </nav>
+      <p class="privacy-note">
+        🔒 Âm thanh chỉ nhận diện trực tiếp, không ghi âm hay lưu trữ.<br />
+        음성은 실시간 인식만 하며 녹음·저장·전송하지 않습니다.
+      </p>
+    </footer>
+  </div>
+
+  <!-- 문장 목록 모달 -->
+  <div id="list-modal" class="list-modal hidden" role="dialog" aria-modal="true" aria-label="Lesson list">
+    <div class="list-sheet">
+      <div class="list-head">
+        <h2>Danh sách câu · 문장 목록</h2>
+        <button id="btn-close-list" type="button" class="close-btn" aria-label="Close">✕</button>
+      </div>
+      <div id="list-body" class="list-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js?v=1.0.0"></script>
+</body>
+</html>
